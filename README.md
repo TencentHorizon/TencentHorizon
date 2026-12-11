@@ -33,6 +33,8 @@
 
 腾讯调研数据开放平台集中呈现历次调研形成的数据集，支持按研究方向浏览和关键词检索。
 
+平台地址：<https://openresearch.tencent.com>
+
 <p align="center">
   <img width="720" alt="腾讯调研数据开放平台数据集页面" src="assets/openresearch-datasets.png" />
 </p>
@@ -40,8 +42,6 @@
 <p align="center">
   <img width="720" alt="腾讯调研数据开放平台核心优势" src="assets/openresearch-advantages.png" />
 </p>
-
-平台地址：<https://openresearch.tencent.com>
 
 ## 使用须知
 
